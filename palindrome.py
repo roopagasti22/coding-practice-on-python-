@@ -8,4 +8,4 @@ class Solution:
         if num == num[::-1]:
             return True
         else:
-            return False
+            return 
